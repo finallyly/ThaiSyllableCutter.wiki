@@ -6,6 +6,7 @@
 *จ,ั,๊,ว,ะ co,help20,ton,co,help2  B,M,M,M,E B,M,E,B,E<br>
 * ข,า#ว#จ,ั,๊,ว,ะ co,vo1#co#co,help20,ton,co,help2  B,E#S#B,M,M,M,E B,E#S#B,M,E,B,E<br>
 *notice if we just use the surface form thai characters like "ข","จ","ว", and ignore the grammar symbols like "co", and "ton",the sentence  accuracy drop to 93.95%<br>
+and also it takes for time to train <br>
 3124 error sentence are as follows <br>
 ถ,ื,อ	B,M,E	B,E,S<br>
 ซ,ึ,ม	B,M,E	B,E,S<br>
